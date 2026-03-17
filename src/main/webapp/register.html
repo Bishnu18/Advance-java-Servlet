@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Create Account</title>
+<style>
+body {
+	margin: 0;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-family: Arial, Helvetica, sans-serif;
+	background: linear-gradient(120deg, #6a11cb, #2575fc);
+}
+
+.container {
+	background: white;
+	padding: 40px;
+	border-radius: 10px;
+	width: 350px;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+	text-align: center;
+	color: #333;
+}
+
+input {
+	width: 100%;
+	padding: 10px;
+	margin-top: 5px;
+	border-radius: 5px;
+	border: 1px solid #ccc;
+}
+
+.submit-btn {
+	margin-top: 15px;
+	background: #28a745;
+	color: white;
+	border: none;
+	padding: 12px;
+	cursor: pointer;
+	font-size: 16px;
+}
+
+.submit-btn:hover {
+	background: #218838;
+}
+
+.login-btn {
+	margin-top: 10px;
+	background: #007bff;
+	color: white;
+	border: none;
+	padding: 10px;
+	width: 100%;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.login-btn:hover {
+	background: #0056b3;
+}
+</style>
+</head>
+<body>
+	<div class="container">
+
+		<h2>Create Account</h2>
+
+		<form action="register" method="post">
+
+			First Name <input type="text" name="firstname"> Last Name <input
+				type="text" name="lastname"> Age <input type="number"
+				name="age"> Email <input type="email" name="email">
+
+			Password <input type="password" name="password"> <input
+				type="submit" value="Create Account" class="submit-btn">
+
+		</form>
+
+		<br> Already have account?
+
+		<form action="login.html">
+			<button class="login-btn">Login</button>
+		</form>
+
+	</div>
+
+</body>
+</html>
